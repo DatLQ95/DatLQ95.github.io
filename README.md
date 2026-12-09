@@ -1,0 +1,60 @@
+# DatLab blog
+
+Jekyll site (theme `minima`) published by GitHub Pages at **https://datlq95.github.io**.
+No build step here: GitHub builds the site on every push to `main`.
+
+## One-time setup
+
+1. On github.com create a **public** repo named exactly **`DatLQ95.github.io`**, without a README.
+2. Push this folder:
+   ```bash
+   git remote add origin https://github.com/DatLQ95/DatLQ95.github.io.git
+   git push -u origin main
+   ```
+3. Repo → **Settings → Pages** → Source: *Deploy from a branch*, Branch: `main`, folder `/ (root)`.
+4. Wait ~1 min, open https://datlq95.github.io. Build status: the repo's **Actions** tab.
+
+## Writing a post
+
+- New file `_posts/YYYY-MM-DD-short-title.md`:
+  ```markdown
+  ---
+  layout: post
+  title: "My post title"
+  date: 2026-12-10 20:00:00 +0100
+  categories: homelab
+  ---
+
+  Text in Markdown.
+  ```
+- Images: put them in `assets/img/` and use `![alt text](/assets/img/name.png)`.
+- Drafts: keep them in `_drafts/` (not published) or on a branch. A post with a future `date` is not published
+  until that date (`future: false`).
+- Publish: `git add`, `git commit`, `git push`. Live in ~1 min.
+
+## Local preview (optional)
+
+macOS ships Ruby 2.6, too old for the `github-pages` gem. Without a newer Ruby, just push and check the live site.
+With Ruby >= 3.0 installed (e.g. via `rbenv`/`ruby-install`):
+
+```bash
+bundle config set --local path vendor/bundle
+bundle install
+bundle exec jekyll serve --drafts   # http://127.0.0.1:4000
+```
+
+## Own domain (later)
+
+Buy a domain, add a `CNAME` file containing it (e.g. `blog.example.com`), set the DNS record (`CNAME` →
+`datlq95.github.io`, or the GitHub Pages `A` records for an apex domain), then enable *Enforce HTTPS* under
+Settings → Pages. `datlab.duckdns.org` cannot be used: DuckDNS has no CNAME records and points at the home IP.
+
+## Files
+
+| Path | Purpose |
+|------|---------|
+| `_config.yml` | Site title, URL, theme, plugins, header pages |
+| `index.md` | Home page: list of posts (minima `home` layout) |
+| `about.md` | About page |
+| `_posts/` | Published posts |
+| `Gemfile` | Local preview only; GitHub ignores it |

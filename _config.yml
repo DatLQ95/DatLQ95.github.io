@@ -1,0 +1,35 @@
+# Site settings. GitHub Pages builds this with Jekyll on every push to main.
+# After a change to this file, push and wait ~1 min; GitHub does not hot-reload it.
+
+title: DatLab
+description: Notes from my homelab and other things I build.
+author: Dat Luong   # minima 2.5 (the version GitHub Pages runs) expects a plain string
+
+# User site: the repo must be named DatLQ95.github.io, served at the root.
+url: "https://datlq95.github.io"
+baseurl: ""
+
+theme: minima
+plugins:
+  - jekyll-feed      # /feed.xml (RSS/Atom)
+  - jekyll-seo-tag   # <title>, description, Open Graph tags
+  - jekyll-sitemap   # /sitemap.xml
+
+github_username: DatLQ95   # footer link (minima 2.5 key)
+
+# Pages shown in the header, in this order.
+header_pages:
+  - about.md
+
+permalink: /:year/:month/:day/:title/
+timezone: Europe/Amsterdam
+
+# Posts dated in the future are not published until that date.
+future: false
+
+exclude:
+  - README.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
