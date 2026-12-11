@@ -1,0 +1,20 @@
+# Rebuilds the GitHub Pages site every Friday, so posts dated in the future (future: false) go live on their date.
+# This does not build the site itself: it asks GitHub Pages for a normal rebuild of main.
+name: Weekly Pages rebuild
+
+on:
+  schedule:
+    - cron: "15 8 * * 5"   # Fridays 08:15 UTC = 09:15 Amsterdam in winter (posts are dated 09:00 +0100)
+  workflow_dispatch:       # manual run: Actions tab, or `gh workflow run weekly-rebuild.yml`
+
+permissions:
+  pages: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"

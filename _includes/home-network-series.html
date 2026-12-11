@@ -1,0 +1,20 @@
+{%- comment -%}
+  List of the home network series. Published parts link to their post, upcoming ones show their date.
+  Usage: {% include home-network-series.html current=3 %} (current = this post's part, optional).
+  site.posts holds only published posts (future: false), so a part turns into a link on the first build after its date.
+{%- endcomment -%}
+{%- assign published = site.posts | where: "series", "home-network" -%}
+<ol>
+{%- for item in site.data.home_network_series %}
+  {%- assign post = published | where: "part", item.part | first %}
+  <li>
+  {%- if include.current == item.part -%}
+    <strong>{{ item.title }}</strong> (this post)
+  {%- elsif post -%}
+    <a href="{{ post.url | relative_url }}">{{ item.title }}</a>
+  {%- else -%}
+    {{ item.title }} <em>(coming {{ item.date | date: "%-d %B %Y" }})</em>
+  {%- endif -%}
+  </li>
+{%- endfor %}
+</ol>
