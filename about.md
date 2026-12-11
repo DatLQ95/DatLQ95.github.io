@@ -14,8 +14,8 @@ By day I'm a test automation engineer. By night, apparently, I'm the father to o
   software: microcontrollers, Bluetooth Low Energy, signal filters for wearable medical devices. I also led a small firmware team, which taught me that a clear Git workflow matters as much as clean code.
 - **Light instead of electrons.** Then I switched to photonics, with a double master's degree at Scuola Superiore
   Sant'Anna in Pisa and TU Eindhoven. My thesis used deep reinforcement learning to plan and optimise networking systems. Almost by accident, that's where I fell for networking.
-- **Networks, then automation.** After graduating I worked as a network engineer, designing L2/L3 networks and
-  consulting the solutions. That turned into my current job: building automated tests, CI/CD pipelines, and the
+- **Networks, then automation.** After graduating I worked as a solution engineer, designing L2/L3 networks and
+  consulting the solutions. It also involve: building automated tests, CI/CD pipelines, and the
   lab environments they run on, with containers and virtual machines.
 
 ## What I like working on
