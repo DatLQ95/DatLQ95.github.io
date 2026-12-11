@@ -61,6 +61,7 @@ Settings → Pages. `datlab.duckdns.org` cannot be used: DuckDNS has no CNAME re
 | `_config.yml` | Site title, URL, theme, plugins, header pages |
 | `index.md` | Home page: list of posts (minima `home` layout) |
 | `about.md` | About page |
+| `home-network.md` | Top-bar page for the home network series (series list) |
 | `_posts/` | Published posts |
 | `_drafts/` | Unpublished drafts (not built by GitHub Pages) |
 | `_data/home_network_series.yml` | Parts of the home network series (title, date) |

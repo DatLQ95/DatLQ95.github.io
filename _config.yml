@@ -19,6 +19,7 @@ github_username: DatLQ95   # footer link (minima 2.5 key)
 
 # Pages shown in the header, in this order.
 header_pages:
+  - home-network.md
   - about.md
 
 permalink: /:year/:month/:day/:title/
