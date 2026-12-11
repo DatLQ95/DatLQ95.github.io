@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Remote access: WireGuard and nothing else"
-date: 2027-01-01 09:00:00 +0100
+date: 2026-12-11 10:03:00 +0100
 categories: homelab
 series: home-network
 part: 3
@@ -45,7 +45,7 @@ remote admin access from the internet. The order matters: never close the old do
   and now validate keys before they go anywhere near the config.
 - **A firewall restart broke the tunnel.** Handshakes kept working, but no traffic flowed. It turned out to be a
   firmware bug where hardware offloading grabbed the VPN traffic after a restart. The dead-man switch from
-  [part 2]({% post_url 2026-12-25-home-network-02-rules-before-changes %}) caught it; a small fix that survives restarts and firmware upgrades keeps it away.
+  [part 2]({% post_url 2026-12-11-home-network-02-rules-before-changes %}) caught it; a small fix that survives restarts and firmware upgrades keeps it away.
 - **Home vs. away.** From inside the house, the public hostname points at my own public IP, which only works if
   the provider's box supports NAT loopback. The simple fix: the VPN is off on home Wi-Fi.
 

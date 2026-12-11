@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Proper HTTPS names for services that never leave home"
-date: 2027-01-08 09:00:00 +0100
+date: 2026-12-11 10:04:00 +0100
 categories: homelab
 series: home-network
 part: 4

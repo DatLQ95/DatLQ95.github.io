@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Should I open it to the internet? A risk register said no"
-date: 2027-01-15 09:00:00 +0100
+date: 2026-12-11 10:05:00 +0100
 categories: homelab
 series: home-network
 part: 5

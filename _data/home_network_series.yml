@@ -1,26 +1,17 @@
 # Parts of the home network series, for _includes/home-network-series.html.
-# A part is linked once its post is published (its date has passed and the site was rebuilt).
 - part: 1
   title: "Where I started: a flat network and a long device list"
-  date: 2026-12-18
 - part: 2
   title: "Rules before changes: snapshots, a dead-man switch and a change log"
-  date: 2026-12-25
 - part: 3
   title: "Remote access: WireGuard and nothing else"
-  date: 2027-01-01
 - part: 4
   title: "Proper HTTPS names for services that never leave home"
-  date: 2027-01-08
 - part: 5
   title: "Should I open it to the internet? A risk register said no"
-  date: 2027-01-15
 - part: 6
   title: "Quick wins: closing doors I didn't know were open"
-  date: 2027-01-22
 - part: 7
   title: "Seeing what my devices do: DNS logging with AdGuard Home"
-  date: 2027-01-29
 - part: 8
   title: "What's next, and what I learned"
-  date: 2027-02-05

@@ -22,6 +22,4 @@ simple to say and slow to do:
 
 ## The posts
 
-A new part every Friday.
-
 {% include home-network-series.html %}

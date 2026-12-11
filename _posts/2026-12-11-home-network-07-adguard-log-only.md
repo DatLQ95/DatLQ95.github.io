@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Seeing what my devices do: DNS logging with AdGuard Home"
-date: 2027-01-29 09:00:00 +0100
+date: 2026-12-11 10:07:00 +0100
 categories: homelab
 series: home-network
 part: 7
@@ -25,7 +25,7 @@ blocklists, for two reasons:
 ## Fitting it in without breaking anything
 
 The router's own DNS already did useful things: local device names, the split-DNS service names from
-[part 4]({% post_url 2027-01-08-home-network-04-https-at-home %}), and rebind protection from [part 6]({% post_url 2027-01-22-home-network-06-quick-wins %}). I didn't want to lose any of that, so AdGuard forwards
+[part 4]({% post_url 2026-12-11-home-network-04-https-at-home %}), and rebind protection from [part 6]({% post_url 2026-12-11-home-network-06-quick-wins %}). I didn't want to lose any of that, so AdGuard forwards
 **everything to the router**, including reverse lookups. As a result:
 
 - every existing name keeps working exactly as before;

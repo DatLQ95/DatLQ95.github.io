@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Quick wins: closing doors I didn't know were open"
-date: 2027-01-22 09:00:00 +0100
+date: 2026-12-11 10:06:00 +0100
 categories: homelab
 series: home-network
 part: 6

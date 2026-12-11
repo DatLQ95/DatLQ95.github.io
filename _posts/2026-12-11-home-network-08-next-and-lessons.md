@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "What's next, and what I learned"
-date: 2027-02-05 09:00:00 +0100
+date: 2026-12-11 10:08:00 +0100
 categories: homelab
 series: home-network
 part: 8

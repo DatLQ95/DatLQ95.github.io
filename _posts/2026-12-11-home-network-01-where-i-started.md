@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Where I started: a flat network and a long device list"
-date: 2026-12-18 09:00:00 +0100
+date: 2026-12-11 10:01:00 +0100
 categories: homelab
 series: home-network
 part: 1

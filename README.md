@@ -30,8 +30,7 @@ No build step here: GitHub builds the site on every push to `main`.
 - Images: put them in `assets/img/` and use `![alt text](/assets/img/name.png)`.
 - Drafts: keep them in `_drafts/` (not published) or on a branch. A post with a future `date` is not published
   until that date (`future: false`), **and only on the first build after it**: GitHub builds only on a push or a
-  manual rebuild (`gh api -X POST repos/DatLQ95/DatLQ95.github.io/pages/builds`). The weekly-rebuild workflow does
-  this every Friday.
+  manual rebuild (`gh api -X POST repos/DatLQ95/DatLQ95.github.io/pages/builds`).
 - Series: posts with `series: home-network` and `part: N` in the front matter; the part list lives in
   `_data/home_network_series.yml` and is shown by `{% include home-network-series.html current=N %}`. Link only to
   posts that are already published: `{% post_url %}` to a future post fails the whole build.
@@ -64,7 +63,6 @@ Settings → Pages. `datlab.duckdns.org` cannot be used: DuckDNS has no CNAME re
 | `home-network.md` | Top-bar page for the home network series (series list) |
 | `_posts/` | Published posts |
 | `_drafts/` | Unpublished drafts (not built by GitHub Pages) |
-| `_data/home_network_series.yml` | Parts of the home network series (title, date) |
-| `_includes/home-network-series.html` | Series list: published parts linked, upcoming ones with their date |
-| `.github/workflows/weekly-rebuild.yml` | Asks Pages for a rebuild every Friday 08:15 UTC, so future-dated posts go live (manual: `gh workflow run weekly-rebuild.yml`) |
+| `_data/home_network_series.yml` | Parts of the home network series (part, title) |
+| `_includes/home-network-series.html` | Series list: published parts linked |
 | `Gemfile` | Local preview only; GitHub ignores it |

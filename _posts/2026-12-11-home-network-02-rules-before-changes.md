@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Rules before changes: snapshots, a dead-man switch and a change log"
-date: 2026-12-25 09:00:00 +0100
+date: 2026-12-11 10:02:00 +0100
 categories: homelab
 series: home-network
 part: 2
