@@ -1,6 +1,6 @@
 # DatLab blog
 
-Jekyll site (theme `minima`) published by GitHub Pages at **https://datlq95.github.io**.
+Jekyll site (theme Minima 3, `auto` skin: light/dark follows the reader, via `remote_theme` pinned to a commit) published by GitHub Pages at **https://datlq95.github.io**.
 No build step here: GitHub builds the site on every push to `main`.
 
 ## One-time setup
@@ -57,7 +57,7 @@ Settings → Pages. `datlab.duckdns.org` cannot be used: DuckDNS has no CNAME re
 
 | Path | Purpose |
 |------|---------|
-| `_config.yml` | Site title, URL, theme, plugins, header pages |
+| `_config.yml` | Site title, URL, theme (+ pinned ref), plugins, `minima:` skin, nav pages, footer social links |
 | `index.md` | Home page: list of posts (minima `home` layout) |
 | `about.md` | About page |
 | `home-network.md` | Top-bar page for the home network series (series list) |

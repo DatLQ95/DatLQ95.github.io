@@ -3,24 +3,35 @@
 
 title: DatLab
 description: Notes from my homelab and other things I build.
-author: Dat Luong   # minima 2.5 (the version GitHub Pages runs) expects a plain string
+author:
+  name: Dat Luong   # Minima 3 expects a mapping (Minima 2.5 took a plain string)
 
 # User site: the repo must be named DatLQ95.github.io, served at the root.
 url: "https://datlq95.github.io"
 baseurl: ""
 
-theme: minima
+# Minima 3 from GitHub, pinned to a commit (master is unreleased and may break; update the ref on purpose).
+remote_theme: jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c
 plugins:
+  - jekyll-remote-theme   # loads remote_theme (in the GitHub Pages allow-list)
   - jekyll-feed      # /feed.xml (RSS/Atom)
   - jekyll-seo-tag   # <title>, description, Open Graph tags
   - jekyll-sitemap   # /sitemap.xml
 
-github_username: DatLQ95   # footer link (minima 2.5 key)
-
-# Pages shown in the header, in this order.
-header_pages:
-  - home-network.md
-  - about.md
+minima:
+  skin: auto   # light or dark, following the reader's system setting
+  # Pages shown in the header, in this order.
+  nav_pages:
+    - home-network.md
+    - about.md
+  # Footer icons (Font Awesome brand ids). The RSS feed link is added after these.
+  social_links:
+    - title: GitHub
+      icon: github
+      url: "https://github.com/DatLQ95"
+    - title: LinkedIn
+      icon: linkedin
+      url: "https://www.linkedin.com/in/luong-dat/"
 
 permalink: /:year/:month/:day/:title/
 timezone: Europe/Amsterdam
