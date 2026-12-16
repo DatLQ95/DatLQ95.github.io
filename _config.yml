@@ -34,6 +34,16 @@ minima:
       url: "https://www.linkedin.com/in/luong-dat/"
 
 permalink: /:year/:month/:day/:title/
+
+# Every post: no date on the page or in the home list (our _layouts/post.html and home.html check this).
+# The date still orders posts and feeds the RSS, sitemap and SEO tags. A post can set hide_date: false to show it.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      hide_date: true
+
 timezone: Europe/Amsterdam
 
 # Posts dated in the future are not published until that date.

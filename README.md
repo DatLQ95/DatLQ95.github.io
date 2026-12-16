@@ -27,6 +27,9 @@ No build step here: GitHub builds the site on every push to `main`.
 
   Text in Markdown.
   ```
+- Dates are not shown: `_config.yml` sets `hide_date: true` for every post. The date stays in the file (ordering,
+  feed, sitemap) but is not printed on the post or the home page list; set `hide_date: false` in a post to show it.
+  Add `permalink: /short-title/` to keep the date out of the URL too.
 - Images: put them in `assets/img/` and use `![alt text](/assets/img/name.png)`.
 - Drafts: keep them in `_drafts/` (not published) or on a branch. A post with a future `date` is not published
   until that date (`future: false`), **and only on the first build after it**: GitHub builds only on a push or a
@@ -57,12 +60,13 @@ Settings → Pages. `datlab.duckdns.org` cannot be used: DuckDNS has no CNAME re
 
 | Path | Purpose |
 |------|---------|
-| `_config.yml` | Site title, URL, theme (+ pinned ref), plugins, `minima:` skin, nav pages, footer social links |
+| `_config.yml` | Site title, URL, theme (+ pinned ref), plugins, `minima:` skin, nav pages, footer social links, post defaults (`hide_date`) |
 | `index.md` | Home page: list of posts (minima `home` layout) |
 | `about.md` | About page |
 | `home-network.md` | Top-bar page for the home network series (series list) |
 | `_posts/` | Published posts |
 | `_drafts/` | Unpublished drafts (not built by GitHub Pages) |
+| `_layouts/post.html`, `_layouts/home.html` | Copies of Minima's at the pinned commit, plus `hide_date` support; re-copy when the pin moves |
 | `_data/home_network_series.yml` | Parts of the home network series (part, title) |
 | `_includes/home-network-series.html` | Series list: published parts linked |
 | `Gemfile` | Local preview only; GitHub ignores it |
